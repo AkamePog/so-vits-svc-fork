@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Virtual environments / bundled site-packages
+venv/
+.venv/
+env/
+Lib/site-packages/
+site-packages/
+
+# Build output
+build/
+dist/
+out/
+
+# IDE
+.vscode/
+.idea/
+
+# Archives
+*.zip
+*.7z
+*.rar
+*.whl
+
+# Optional: large weights/datasets (если не хочешь пушить)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+datasets/
+data/
+models/
